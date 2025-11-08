@@ -1,0 +1,2 @@
+vhdl work "alu_4_bit.vhd"
+vhdl work "alu_4_bit_tb.vhd"
